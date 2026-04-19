@@ -1,4 +1,4 @@
-# MedSegmentaion-ModelDistil
+# ModelDistil - Medical Classification & Segmentation
 
 Ce projet explore différentes stratégies de Distillation de Connaissances (Knowledge Distillation) appliquées à la classification d'images médicales. L'objectif est de transférer l'expertise d'un modèle "Maître" (complexe et lourd) vers un modèle "Élève" (léger et rapide), tout en préservant des performances élevées pour le diagnostic médical.
 
